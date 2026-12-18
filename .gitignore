@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Local environment / secrets (POPIA: never commit keys or client data)
+.env
+.env.*
+!.env.example
+
+# Logs & OS cruft
+npm-debug.log*
+*.log
+.DS_Store
+.netlify/
